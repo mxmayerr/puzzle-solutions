@@ -1,3 +1,6 @@
+---
+redirect_to: https://www.maxcyrusmayer.com/puzzles/games-night
+---
 
 ## December 2024: Games Night!
 Date: December 2025  

@@ -1,3 +1,6 @@
+---
+redirect_to: https://www.maxcyrusmayer.com/puzzles/sum-one-somewhere
+---
 
 ## April 2025: Sum One, Somewhere
 Date: April 2025  
