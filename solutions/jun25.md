@@ -1,3 +1,6 @@
+---
+redirect_to: https://www.maxcyrusmayer.com/puzzles/some-ones-somewhere
+---
 
 ## June 2025: Some Ones, Somewhere
 Date: June 2025  

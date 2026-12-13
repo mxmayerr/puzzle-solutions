@@ -1,3 +1,6 @@
+---
+redirect_to: https://www.maxcyrusmayer.com/puzzles/top-score-give-or-take
+---
 
 ## February 2025: Top Score (Give or Take)
 Date: February 2025  

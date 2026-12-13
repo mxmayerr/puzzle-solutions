@@ -1,4 +1,5 @@
 ---
+redirect_to: https://www.maxcyrusmayer.com/puzzles
 title: Max's Puzzle Solutions
 layout: page
 ---

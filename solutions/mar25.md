@@ -1,3 +1,6 @@
+---
+redirect_to: https://www.maxcyrusmayer.com/puzzles/hall-of-mirrors-3
+---
 
 ## March 2025: Hall of Mirrors 3
 Date: March 2025  

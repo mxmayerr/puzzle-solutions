@@ -1,3 +1,6 @@
+---
+redirect_to: https://www.maxcyrusmayer.com/puzzles/somewhat-square-sudoku
+---
 
 ## January 2025: Somewhat Square Sudoku
 Date: January 2025  
